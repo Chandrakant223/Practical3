@@ -1,5 +1,5 @@
 import React from "react";
-import Counter from "./Counter";
+import Counter from "./components/counter";
 
 function App() {
 return (
@@ -8,3 +8,5 @@ return (
 </div>
 );
 }
+
+export default App;
